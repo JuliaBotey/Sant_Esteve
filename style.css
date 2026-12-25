@@ -1,0 +1,278 @@
+body {
+  font-family: 'Segoe UI', Arial, sans-serif;
+  background-color: #f8f5f0;
+  color: #2c3e50;
+  text-align: center;
+  margin: 0;
+  padding: 20px;
+}
+
+header h1 {
+  color: #8b0000; /* Vermell nadalenc */
+  margin-bottom: 5px;
+}
+
+/* Permet fer scroll horitzontal en pantalles petites si l'arbre és ample */
+.arbre-contenidor {
+  overflow-x: auto;
+  width: 100%;
+  padding: 20px 0;
+}
+
+.arbre {
+  width: max-content; /* S'adapta a l'amplada real de tots els familiars */
+  min-width: 100%;    /* Si hi cap a la pantalla, el manté centrat */
+  margin: 0 auto;
+}
+
+/* Dibuix de les branques de l'arbre */
+.arbre ul {
+  padding-top: 20px;
+  position: relative;
+  display: flex;
+  justify-content: center;
+  padding-left: 0;
+}
+
+.arbre li {
+  list-style-type: none;
+  position: relative;
+  padding: 20px 10px 0 10px;
+  text-align: center;
+}
+
+/* Línies horitzontals i verticals */
+.arbre li::before, .arbre li::after {
+  content: '';
+  position: absolute;
+  top: 0;
+  right: 50%;
+  border-top: 2px solid #8c7b6b;
+  width: 50%;
+  height: 20px;
+}
+
+.arbre li::after {
+  right: auto;
+  left: 50%;
+  border-left: 2px solid #8c7b6b;
+}
+
+.arbre li:only-child::after, .arbre li:only-child::before {
+  display: none;
+}
+
+.arbre li:first-child::before, .arbre li:last-child::after {
+  border: 0 none;
+}
+
+.arbre li:last-child::before {
+  border-right: 2px solid #8c7b6b;
+  border-radius: 0 5px 0 0;
+}
+
+.arbre li:first-child::after {
+  border-radius: 5px 0 0 0;
+}
+
+.arbre ul ul::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 50%;
+  border-left: 2px solid #8c7b6b;
+  width: 0;
+  height: 20px;
+}
+
+/* Targeta de cada familiar */
+.persona {
+  border: 2px solid #d4c4b7;
+  padding: 10px;
+  background-color: #ffffff;
+  border-radius: 12px;
+  display: inline-block;
+  cursor: pointer;
+  width: 110px;
+  box-shadow: 0 4px 6px rgba(0,0,0,0.08);
+  transition: transform 0.2s, border-color 0.2s;
+}
+
+.persona:hover {
+  transform: scale(1.08);
+  border-color: #2e7d32; /* Verd nadalenc */
+}
+
+.persona img {
+  width: 60px;
+  height: 60px;
+  border-radius: 50%;
+  object-fit: cover;
+  margin-bottom: 5px;
+}
+
+.persona .nom {
+  font-weight: bold;
+  font-size: 0.9rem;
+  display: block;
+}
+
+/* Finestra emergent (Modal) */
+.modal {
+  display: none;
+  position: fixed;
+  z-index: 10;
+  left: 0;
+  top: 0;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(0,0,0,0.6);
+  justify-content: center;
+  align-items: center;
+}
+
+.modal-contingut {
+  background-color: white;
+  padding: 25px;
+  border-radius: 16px;
+  width: 90%;
+  max-width: 350px;
+  position: relative;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+}
+
+.modal-contingut img {
+  width: 120px;
+  height: 120px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 3px solid #2e7d32;
+}
+
+.tancar {
+  position: absolute;
+  top: 10px;
+  right: 15px;
+  font-size: 28px;
+  cursor: pointer;
+  color: #888;
+}
+
+/* Contenidor per posar dues parelles una al costat de l'altra */
+.parella {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 20px;
+  position: relative;
+}
+
+/* Línia horitzontal que uneix els dos membres de la parella */
+.parella::before {
+  content: '';
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  width: 24px;
+  height: 2px;
+  background-color: #8c7b6b;
+  z-index: -1;
+}
+
+/* Posició dinàmica: sempre cau al centre del primer membre (Jordi, Manel, Dani, Gibet) */
+.arbre ul ul li.te-parella::before {
+  left: 0;
+  right: auto;
+  width: calc(50% - 77px);
+  border-top: 2px solid #8c7b6b;
+  border-right: 0;
+}
+
+.arbre ul ul li.te-parella::after {
+  left: calc(50% - 77px);
+  width: calc(50% + 77px);
+  border-left: 2px solid #8c7b6b;
+  border-top: 2px solid #8c7b6b;
+}
+
+/* Primer fill (ex: Jordi, Dani): tallem la línia horitzontal sobrant a l'esquerra */
+.arbre ul ul li.te-parella:first-child::before {
+  border-top: 0 none;
+}
+
+.arbre ul ul li.te-parella:first-child::after {
+  border-radius: 5px 0 0 0;
+}
+
+/* Últim fill (ex: Manel, Gibet): tallem la línia horitzontal sobrant a la dreta */
+.arbre ul ul li.te-parella:last-child::before {
+  border-right: 2px solid #8c7b6b;
+  border-radius: 0 5px 0 0;
+}
+
+.arbre ul ul li.te-parella:last-child::after {
+  border-top: 0 none;
+  border-left: 0 none;
+}
+
+/* 1. Amaguem el palet vertical original que baixa dels pares quan només hi ha un fill amb parella */
+.arbre ul ul:has(> li.te-parella:only-child)::before {
+  display: none;
+}
+
+/* 2. Dibuixem la corba inferior (del mig cap al Jordi / Xavier) */
+.arbre ul ul li.te-parella:only-child::before {
+  box-sizing: border-box;
+  display: block;
+  position: absolute;
+  top: 0;
+  left: 67px;              /* Centre exacte del Jordi / Xavier */
+  right: calc(50% + 5px);  /* S'atura EXACTAMENT on comença la corba de ::after */
+  width: auto;
+  height: 20px;
+  border-top: 2px solid #8c7b6b;
+  border-left: 2px solid #8c7b6b;
+  border-right: 0 none;
+  border-bottom: 0 none;
+  border-radius: 5px 0 0 0;
+}
+
+/* 3. Dibuixem la baixada vertical i la corba superior */
+.arbre ul ul li.te-parella:only-child::after {
+  box-sizing: border-box;
+  display: block;
+  position: absolute;
+  top: -20px;
+  left: 50%;
+  width: 10px;
+  height: 21px;
+  border-top: 0 none;
+  border-left: 0 none;
+  border-right: 2px solid #8c7b6b;
+  border-bottom: 2px solid #8c7b6b;
+  border-radius: 0 0 5px 0;
+  transform: translateX(-100%);
+}
+
+/* Quan els fills només són del primer membre (ex: Manel),
+   la línia vertical cap als fills surt de sota seu */
+.arbre li.fills-primer > ul::before {
+  left: calc(50% - 77px);
+}
+
+/* Quan un fill únic NO té parella (com la Júlia),
+   allarguem la línia vertical perquè toqui la targeta */
+.arbre ul ul li:not(.te-parella):only-child::before {
+  display: block;
+  position: absolute;
+  top: 0;
+  left: 50%;
+  right: auto;
+  width: 0;
+  height: 20px;
+  border-top: 0 none;
+  border-right: 0 none;
+  border-left: 2px solid #8c7b6b;
+  border-radius: 0;
+}

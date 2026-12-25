@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="ca">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Arbre Familiar de Nadal</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header>
+    <h1>🎄 L'Arbre de la Família</h1>
+    <p>Toca sobre qualsevol familiar per veure la seva foto i informació!</p>
+  </header>
+
+  <!-- Aquí es dibuixarà l'arbre sencer -->
+  <div class="arbre-contenidor">
+    <div id="arbre"></div>
+  </div>
+
+  <!-- Finestra emergent (oculta fins que es fa clic en algú) -->
+  <div id="modal" class="modal">
+    <div class="modal-contingut">
+      <span id="tancar" class="tancar">&times;</span>
+      <img id="modal-foto" src="" alt="Foto del familiar">
+      <h2 id="modal-nom">Nom</h2>
+      <p id="modal-naixement">Data de naixement</p>
+      <p id="modal-nota">Una curiositat o nota divertida</p>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
