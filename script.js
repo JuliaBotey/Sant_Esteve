@@ -381,9 +381,9 @@ const familia = {
                     nota: "???"
                 },
                 {
-                    nom: "Carmen Cervera",
+                    nom: "Carmen Sempere",
                     naixement: "???",
-                    foto: "Familia_Camos_Grau/Carmen_Cervera_01.jpg",
+                    foto: "Familia_Camos_Grau/Carmen_Sempere_01.jpg",
                     nota: "???"
                 }
             ],
