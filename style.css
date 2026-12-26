@@ -276,3 +276,18 @@ header h1 {
   border-left: 2px solid #8c7b6b;
   border-radius: 0;
 }
+
+/* Quan la pantalla és estreta (mòbil o tauleta petita) */
+@media (max-width: 768px) {
+  body {
+    padding: 10px;
+  }
+
+  header h1 {
+    font-size: 1.5rem;
+  }
+
+  .arbre {
+    zoom: 0.5; /* Mostra l'arbre al 50% de la mida; prova 0.4 si és molt ample */
+  }
+}

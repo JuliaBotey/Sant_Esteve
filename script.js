@@ -10,7 +10,7 @@ const familia = {
         {
             nom: "Adela Grau Coromina",
             naixement: "??? de ??? del 1922 - ??? de ??? del 2014",
-            foto: "https://via.placeholder.com/150?text=Adela_Grau_Coromina", // o "fotos/Adela_Grau_Coromina.jpg"
+            foto: "Familia_Camos_Grau/Adela_Grau_Coromina_01.jpg", // o "fotos/Adela_Grau_Coromina.jpg"
             nota: "???"
         }
     ],
@@ -26,7 +26,7 @@ const familia = {
                 {
                     nom: "Pili Chacón",
                     naixement: "24 de Setembre del ???",
-                    foto: "https://via.placeholder.com/150?text=Pili_Chacon",
+                    foto: "Familia_Camos_Grau/Pili_Chacon_01.jpg",
                     nota: "???"
                 }
             ],
@@ -36,13 +36,13 @@ const familia = {
                         {
                             nom: "Xavier Camós Chacón",
                             naixement: "12 de Desembre del ???",
-                            foto: "https://via.placeholder.com/150?text=Xavier_Camos_Chacon",
+                            foto: "Familia_Camos_Grau/Xavier_Camos_Chacon_01.jpg",
                             nota: "???"
                         },
                         {
                             nom: "Tània",
                             naixement: "30 d'Octubre del ???",
-                            foto: "https://via.placeholder.com/150?text=Tania",
+                            foto: "Familia_Camos_Grau/Tania_01.jpg",
                             nota: "???"
                         }
                     ],
@@ -214,7 +214,7 @@ const familia = {
                 {
                     nom: "Rosa Maria Camós Grau",
                     naixement: "1954 - ???",
-                    foto: "https://via.placeholder.com/150?text=Rosa_Maria_Camos_Grau",
+                    foto: "Familia_Camos_Grau/Rosa_Maria_Camos_Grau_01.jpg",
                     nota: "???"
                 },
                 {
@@ -266,7 +266,7 @@ const familia = {
                         {
                             nom: "Anna Claret Camós",
                             naixement: "9 de Juliol del ???",
-                            foto: "https://via.placeholder.com/150?text=Anna_Claret_Camos",
+                            foto: "Familia_Camos_Grau/Anna_Claret_Camos_02.jpg",
                             nota: "???"
                         },
                     ],
@@ -364,7 +364,7 @@ const familia = {
                         {
                             nom: "Jordi Camós Paz",
                             naixement: "15 de Maig del ???",
-                            foto: "https://via.placeholder.com/150?text=Jordi_Camos_Paz",
+                            foto: "Familia_Camos_Grau/Jordi_Camos_Paz_02.jpg",
                             nota: "???"
                         }
                     ]
@@ -383,7 +383,7 @@ const familia = {
                 {
                     nom: "Carmen Cervera",
                     naixement: "???",
-                    foto: "https://via.placeholder.com/150?text=Carmen_Cervera",
+                    foto: "Familia_Camos_Grau/Carmen_Cervera_01.jpg",
                     nota: "???"
                 }
             ],
@@ -393,13 +393,13 @@ const familia = {
                         {
                             nom: "Gisela Camós Cervera",
                             naixement: "14 de Març del ???",
-                            foto: "https://via.placeholder.com/150?text=Gisela_Camos_Cervera",
+                            foto: "Familia_Camos_Grau/Gisela_Camos_Cervera_01.jpg",
                             nota: "???"
                         },
                         {
                             nom: "Marc Sabater",
                             naixement: "6 de Gener del 1982",
-                            foto: "https://via.placeholder.com/150?text=Marc_Sabater",
+                            foto: "Familia_Camos_Grau/Marc_Sabater_01.jpg",
                             nota: "???"
                         }
                     ]
@@ -425,7 +425,7 @@ const familia = {
                 {
                     nom: "Clara Cervera Camós",
                     naixement: "26 d'Abril del ???",
-                    foto: "https://via.placeholder.com/150?text=Clara_Cervera_Camos",
+                    foto: "Familia_Camos_Grau/Clara_Cervera_Camos_02.jpg",
                     nota: "???"
                 },
                 {
