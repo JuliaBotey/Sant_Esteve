@@ -4,13 +4,13 @@ const familia = {
         {
             nom: "Just Camós Sabater",
             naixement: "??? de ??? del 1918 - ??? de ??? del 2002",
-            foto: "https://via.placeholder.com/150?text=Just_Camos_Sabater", // o "fotos/Just_Camos_Sabater.jpg"
+            foto: "Familia_Camos_Grau/Just_Camos_Sabater_01.jpg", // o "fotos/Just_Camos_Sabater.jpg"
             nota: "???"
         },
         {
             nom: "Adela Grau Coromina",
             naixement: "??? de ??? del 1922 - ??? de ??? del 2014",
-            foto: "Familia_Camos_Grau/Adela_Grau_Coromina_01.jpg", // o "fotos/Adela_Grau_Coromina.jpg"
+            foto: "Familia_Camos_Grau/Adela_Grau_Coromina_02.jpg", // o "fotos/Adela_Grau_Coromina.jpg"
             nota: "???"
         }
     ],
@@ -84,26 +84,26 @@ const familia = {
                     membres: [
                         {
                             nom: "Dani Camós Daurella",
-                            naixement: "5 de Gener del ???",
+                            naixement: "5 de Gener del 1980",
                             foto: "Familia_Camos_Grau/Dani_Camos_Daurella_06.jpg",
                             nota: "???"
                         },
                         {
-                            nom: "Diane",
-                            naixement: "7 d'Agost del ???",
+                            nom: "Diane Zovighian",
+                            naixement: "7 d'Agost del 1985",
                             foto: "Familia_Camos_Grau/Diane_04.jpg",
                             nota: "???"
                         }
                     ],
                     fills: [
                         {
-                            nom: "Nora Camós",
-                            naixement: "1 d'Octubre del ???",
+                            nom: "Nora Camós Zovighian",
+                            naixement: "1 d'Octubre del 2014",
                             foto: "Familia_Camos_Grau/Nora_Camos_09.jpg",
                             nota: "???"
                         },
                         {
-                            nom: "Nael Camós",
+                            nom: "Nael Camós Zovighian",
                             naixement: "18 de Novembre del 2017",
                             foto: "Familia_Camos_Grau/Nael_Camos_03.jpg",
                             nota: "???"
@@ -325,7 +325,7 @@ const familia = {
                     nom: "Kique Camós Grau",
                     naixement: "4 de Desembre del 1956",
                     foto: "Familia_Camos_Grau/Kique_Camos_Grau_03.jpg",
-                    nota: "???"
+                    nota: "El que sempre intenta quedar-se els regals de tothom."
                 },
                 {
                     nom: "Conchi Paz",

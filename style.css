@@ -291,3 +291,40 @@ header h1 {
     zoom: 0.5; /* Mostra l'arbre al 50% de la mida; prova 0.4 si és molt ample */
   }
 }
+
+/* Quan un pare té la marca fills-primer (com el Toni) i només té UN fill: */
+
+/* 1. El palet superior surt de sota el primer membre (el Toni) */
+.arbre li.fills-primer > ul::before {
+  display: block !important;
+  position: absolute;
+  top: 0;
+  left: calc(50% - 77px) !important;
+  width: 0;
+  height: 20px;
+  border-left: 2px solid #8c7b6b;
+  border-right: 0 none;
+}
+
+/* 2. Si el fill NO té parella, allarguem la línia vertical recta fins a ell */
+.arbre li.fills-primer > ul > li:not(.te-parella):only-child::before {
+  left: calc(50% - 77px) !important;
+  width: 77px;
+  border-top: 2px solid #8c7b6b;
+  border-left: 2px solid #8c7b6b;
+  border-right: 0 none;
+  border-radius: 5px 0 0 0;
+}
+
+/* 3. Si el fill SÍ té parella, la línia també surt des de la posició del Toni */
+.arbre li.fills-primer > ul > li.te-parella:only-child::before {
+  left: calc(50% - 77px) !important;
+  width: 0;
+  border-top: 0 none;
+  border-left: 2px solid #8c7b6b;
+  border-radius: 0;
+}
+
+.arbre li.fills-primer > ul > li.te-parella:only-child::after {
+  display: none;
+}
